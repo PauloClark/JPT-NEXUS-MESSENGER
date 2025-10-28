@@ -32,14 +32,14 @@ body {
   display: flex;
   flex-direction: column;
   overflow-y: auto;
-  position: relative;
-  z-index: 10;
+  z-index: 2;
 }
 
 .sidebar h2 {
   text-align: center;
   padding: 15px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: bold;
 }
 
 .contact {
@@ -87,13 +87,12 @@ body {
   opacity: 0.8;
 }
 
-/* Chat area */
+/* Chat */
 .chat {
   flex: 1;
   background: #f5f2fa;
   display: flex;
   flex-direction: column;
-  position: relative;
   z-index: 1;
 }
 
@@ -104,6 +103,7 @@ body {
   padding: 15px;
   background: #fff;
   border-bottom: 1px solid #ddd;
+  flex-shrink: 0;
 }
 
 .chat-header-img {
@@ -140,15 +140,19 @@ body {
 
 .sent {
   background: #a566d9;
-  color: #fff;
+  color: white;
   align-self: flex-end;
 }
 
+/* Footer (fixed typing box) */
 .chat-footer {
   display: flex;
   padding: 15px;
   background: #fff;
   border-top: 1px solid #ddd;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 3;
 }
 
 .chat-footer input {
